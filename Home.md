@@ -1,4 +1,4 @@
 Welcome to the CommandParser wiki!
 
 
-![](screenshots/CommandParserScreenShot.PNG)
+![](https://github.com/sachinites/CommandParser/screenshots/CommandParserScreenShot.PNG)
